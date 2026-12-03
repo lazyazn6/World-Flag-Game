@@ -1,0 +1,13 @@
+
+{
+  "name": "world-flag-championship",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multiplayer World Flag Championship",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
